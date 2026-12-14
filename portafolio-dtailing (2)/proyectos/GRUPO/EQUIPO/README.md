@@ -51,7 +51,7 @@ Two projects, three assessment periods. D'tailing Auto manages an auto-detailing
 
 ### Original project · D'tailing Auto
 
-TODO: two sentences on what the final system does, the DBMS and version, and the record the public test created.
+D'tailing Auto: two sentences on what the final system does, the DBMS and version, and the record the public test created.
 
 <p>
 <a href="propio/README.md#partial-3"><img alt="Project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
@@ -63,11 +63,11 @@ TODO: two sentences on what the final system does, the DBMS and version, and the
 
 #### Demo video
 
-TODO: YouTube link and timestamps.
+D'tailing Auto: YouTube link and timestamps.
 
-### Assigned project · TODO name
+### Assigned project · SISMOS 
 
-TODO: two sentences on the implemented improvements and how they were verified.
+SISMO: two sentences on the implemented improvements and how they were verified.
 
 <p>
 <a href="principal/README.md#partial-3"><img alt="Project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
@@ -83,7 +83,7 @@ TODO: YouTube link and timestamps.
 
 ### Gallery · Partial 3
 
-| Original project · D'tailing Auto | Assigned project · TODO |
+| Original project · D'tailing Auto | Assigned project · SISMOS |
 | --- | --- |
 | [![Access](propio/docs/img/parcial-3/01-acceso.png)](propio/docs/img/parcial-3/01-acceso.png)<br>Public access | [![Before](principal/docs/img/parcial-3/mejora-01-antes.png)](principal/docs/img/parcial-3/mejora-01-antes.png)<br>Improvement 1 · before |
 | [![Main](propio/docs/img/parcial-3/02-operacion.png)](propio/docs/img/parcial-3/02-operacion.png)<br>Main operation | [![After](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Improvement 1 · after |
