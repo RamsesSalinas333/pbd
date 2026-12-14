@@ -1,12 +1,8 @@
 # Database projects · D'tailing Auto
 
-Semester 2027-1 · GRUPO · TODO program · IPN · ESCOM
+Semester 2027-1 · GRUPO · INTELLIGENCE ARTIFICIAL · IPN · ESCOM
 
-<p align="center">
-  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
-</p>
+
 
 **D'tailing Auto diagrams** · [EER](propio/docs/eer.png) · [Relational model](propio/docs/schema.png) · [Notation and editable files](propio/README.md#database-diagrams)
 
@@ -14,11 +10,9 @@ Two projects, three assessment periods. D'tailing Auto manages an auto-detailing
 
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-| TODO Last name First name · TODO boleta | [@TODO](https://github.com/TODO) | TODO |
-| TODO | [@TODO](https://github.com/TODO) | TODO |
-| TODO | [@TODO](https://github.com/TODO) | TODO |
+|Molina Zavaleta Angie Lalaine · 2024340322 | https://github.com/angiezains | Citation scheme ER/EER, DDL,  |
+| Salinas Garcia Hugo Ramses · 2026630341 | [@RamsesSalinas333](https://github.com/RamsesSalinas333) | relational algebra,normal forms and domain checks, application |
 
-Team pull request: TODO link. Each member must submit its URL individually in Classroom.
 
 ## Partial 1
 
@@ -29,7 +23,7 @@ Team pull request: TODO link. Each member must submit its URL individually in Cl
 
 ### Gallery · Partial 1
 
-| Original project · D'tailing Auto | Assigned project · TODO |
+| Original project · D'tailing Auto | Assigned project · SISMOS |
 | --- | --- |
 | [![ER](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER · TODO caption | [![Paper](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Paper · title, authors and DOI |
 | [![EER](propio/docs/eer.png)](propio/docs/eer.png)<br>EER · two specializations | [![Upstream](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Upstream · TODO commit |
