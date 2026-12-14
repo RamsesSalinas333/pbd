@@ -20,7 +20,7 @@ Notation: (min,max) cardinalities next to each entity, `d` = disjoint specializa
 
 ## Partial 2
 
-1. **Public application.** URL: TODO. Test record `TODO key` sent from outside the local network and verified with `SELECT ... WHERE <same key>`: see `docs/img/parcial-2/04-select-registro.png`.
+1. **Public application.** URL: localhost:5050 . Test record `key` sent from outside the local network and verified with `SELECT ... WHERE <same key>`: see `docs/img/parcial-2/04-select-registro.png`.
 2. **Normalization.** Decision: TODO. Dependencies, candidate keys, 3NF justification and BCNF check: TODO link.
 3. **RelaX vs SQL.** Query: TODO. Same result in both: `docs/img/parcial-2/relax.png`.
 
@@ -30,7 +30,7 @@ Browser → website → backend/API → DBMS. TODO: diagram `docs/architecture.p
 
 ## Partial 3
 
-TODO: final version, public URL, how to reproduce (commands, no credentials; use `.env.example`), and what the five screenshots show.
+dtailing: final version, public URL, how to reproduce (commands, no credentials; use `.env.example`), and what the five screenshots show.
 
 ## Contributions and credits
 
@@ -38,4 +38,3 @@ TODO: final version, public URL, how to reproduce (commands, no credentials; use
 | --- | --- | --- |
 | TODO | TODO | TODO commits/links |
 
-Third-party sources: TODO. Generative AI assistance: TODO.
