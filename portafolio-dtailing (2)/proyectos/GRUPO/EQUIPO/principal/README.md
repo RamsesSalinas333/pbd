@@ -1,4 +1,4 @@
-# Assigned project · TODO (Sismos / Agua CDMX / Obra pública)
+# Assigned project · Sismos
 
 Semester 2027-1 · [Back to portfolio](../README.md)
 
