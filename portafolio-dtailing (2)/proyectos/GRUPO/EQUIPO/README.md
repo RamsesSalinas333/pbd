@@ -38,7 +38,7 @@ Two projects, three assessment periods. D'tailing Auto manages an auto-detailing
 
 ### Gallery · Partial 2
 
-| Original project · D'tailing Auto | Assigned project · TODO |
+| Original project · D'tailing Auto | Assigned project · sismos |
 | --- | --- |
 | [![Public page](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Public page opened | [![Updated paper](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
 | [![Registration](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Registration completed | [![Clone](principal/docs/img/parcial-2/clon-TODO.png)](principal/docs/img/parcial-2/clon-TODO.png)<br>TODO · local checkout |
