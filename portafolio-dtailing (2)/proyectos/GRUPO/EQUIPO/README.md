@@ -28,7 +28,7 @@ Two projects, three assessment periods. D'tailing Auto manages an auto-detailing
 | [![ER](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER · TODO caption | [![Paper](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Paper · title, authors and DOI |
 | [![EER](propio/docs/eer.png)](propio/docs/eer.png)<br>EER · two specializations | [![Upstream](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Upstream · TODO commit |
 | [![Relational](propio/docs/schema.png)](propio/docs/schema.png)<br>Relational model · keys and cardinalities | [![Checkout](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Local checkout · TODO who |
-| [![Landing](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | [![Data](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Data or schema view |
+| [![Landing](propio/docs/img/parcial-1/WhatsApp-Image-2026-12-14-at-3.02.29-AM.JPEG)](propio/docs/img/parcial-1/WhatsApp-Image-2026-12-14-at-3.02.29-AM).JPEG)<br>Public landing page | [![Data](principal/docs/img/parcial-1/WhatsApp-Image-2026-12-14-at-3.02.29-AM.JPEG)](principal/docs/img/parcial-1/WhatsApp-Image-2026-12-14-at-3.02.29-AM.JPEG)<br>Data or schema view |
 
 ## Partial 2
 
