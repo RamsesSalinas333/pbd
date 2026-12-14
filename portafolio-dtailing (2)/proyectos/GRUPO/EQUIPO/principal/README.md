@@ -4,8 +4,7 @@ Semester 2027-1 · [Back to portfolio](../README.md)
 
 ## Partial 1
 
-- Original repository and version reviewed: TODO link + commit.
-- Original paper: TODO title, authors, DOI.
+- Original repository and version reviewed: https://github.com/gabrielhuav/Seismic-Data-Visualization-System.
 - Problem and data: TODO (3–5 lines).
 - Screenshots: `docs/img/parcial-1/` (paper, repository and revision, downloaded project, data or schema view).
 
@@ -37,10 +36,4 @@ Semester 2027-1 · [Back to portfolio](../README.md)
 | --- | --- | --- | --- | --- | --- |
 | 1 | TODO | TODO | TODO | TODO | `mejora-01-antes.png` → `mejora-01.png` |
 
-## Contributions and credits
-
-| Member | Contribution | Evidence |
-| --- | --- | --- |
-| TODO | TODO | TODO |
-
-Third-party sources: TODO. Generative AI assistance: TODO.
+| TODO | TODO | TODO |.
