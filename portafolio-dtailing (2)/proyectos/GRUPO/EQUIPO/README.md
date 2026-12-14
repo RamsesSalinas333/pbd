@@ -90,7 +90,3 @@ TODO: YouTube link and timestamps.
 | [![Data](propio/docs/img/parcial-3/03-datos.png)](propio/docs/img/parcial-3/03-datos.png)<br>Stored data | [![Imp2](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Improvement 2 · before and after |
 | [![Feature](propio/docs/img/parcial-3/04-funcion.png)](propio/docs/img/parcial-3/04-funcion.png)<br>Another feature | [![Tests](principal/docs/img/parcial-3/pruebas.png)](principal/docs/img/parcial-3/pruebas.png)<br>Automated verification |
 | [![Validation](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation or representative result |  |
-
-## Credits
-
-The project pages identify individual evidence, third-party sources and generative AI assistance. TODO: declare the tools used and for what, or state that none were used.
