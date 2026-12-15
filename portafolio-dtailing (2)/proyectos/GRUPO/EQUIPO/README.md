@@ -19,7 +19,7 @@ Two projects, three assessment periods. D'tailing Auto manages customer appointm
 
 Team pull request: Pending PR URL (to be linked once opened). Each member must submit its URL individually in Classroom.
 
-## Partial 1
+## Partial 1.
 
 | Project | Evidence |
 | --- | --- |
