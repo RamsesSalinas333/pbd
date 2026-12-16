@@ -15,6 +15,7 @@ Two projects, three assessment periods. D'tailing Auto manages customer appointm
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
 | Molina Zavaleta Angie Lalaine · 2024340322 | [@angiezains](https://github.com/angiezains) | Appointment scheme, ER and EER diagrams, DDL |
+
 | Salinas Garcia Hugo Ramses · 2026630341 | [@RamsesSalinas333](https://github.com/RamsesSalinas333) | Relational algebra, normal forms, domain checks and application |
 
 Team pull request: PENDIENTE link. Each member must submit its URL individually in Classroom.
